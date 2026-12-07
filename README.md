@@ -7,7 +7,7 @@
 </p>
 
 
-<p align="center"><img width="400" src="https://i.postimg.cc/brXXRdrM/Untitled166-20261122162151.webp" alt="kaveh!" align="left" width="400" /></p>
+<p align="center"><img width="400" src="https://i.postimg.cc/brXXRdrM/Untitled166-20261122162151.webp" alt="icon" align="left" width="400" /></p>
 <div align="left"> ㅤ </div>
 <div align="left"> ㅤ </div>
 <div align="left"> ㅤ </div>
