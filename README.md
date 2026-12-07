@@ -26,13 +26,13 @@ ${\text{\color{#676765} ᕱᰍ。　\color{#7c7b76} text　\color{#86867c} text�
 <td>
   <details>
 <summary>$\color{#6b334a}{\textsf{ㅤㅤㅤㅤㅤPTㅤInfoㅤㅤㅤㅤㅤ}}$</summary>
-<sub>${\color{#717170}{\textsf I'm‎　usually‎　off-tab;‎　whisper‎　to　interact.}}$
+<sub>${\color{#717170}{\textsf text}}$
 </br>
-${\color{#676b67}{\textsf C+H　is　always　encouraged,　even　when　I'm　with　friends.}}$
+${\color{#676b67}{\textsf text}}$
 </br>
-${\color{#5b6563}{\textsf Please　don't　copy　my　skins,　light　inspo　is　okay.}}$
+${\color{#5b6563}{\textsf text}}$
 </br>
-${\color{#515e62}{\textsf Usually　sitting　by　the　bakery,　docks,　or　at　a　regi...}}$
+${\color{#515e62}{\textsf text}}$
 
 
   </details>
