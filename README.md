@@ -12,9 +12,9 @@
 <div align="left"> ㅤ </div>
 <div align="left"> ㅤ </div>
 <p align="left">
-${\color{#4c505f}{\textsf . ⺣ . ᩙᧆ݂}} \color{#717170}{\textsf{text}}ㅤ\color{#b1a88e}{\textsf{text}}   \color{#878787}{\textsf{text}}  \color{#decfa3}{\textsf{text}}ㅤ\color{#b1a88e}{\textsf{text}}$
+${\color{#4c505f}{\textsf . ⺣ . ᩙᧆ݂}} \color{#717170}{\textsf{flynn}}ㅤ\color{#b1a88e}{\textsf{or}}   \color{#878787}{\textsf{mimix}}  \color{#decfa3}{\textsf{he}}ㅤ\color{#b1a88e}{\textsf{any prns}}$
 <br/>
-${\color{#b1a88e}{\textsf text }} \color{#decfa3}{\textsf{┣▇▇▇═──}} \color{#717170}{\textsf{text}}  \color{#4c505f}{\textsf{text}}$
+${\color{#b1a88e}{\textsf isfp-t }} \color{#decfa3}{\textsf{┣▇▇▇═──}} \color{#717170}{\textsf{bi-lesbian}}  \color{#4c505f}{\textsf{genderfluid}}$
 <br/>
 ${\text{\color{#676765} ᕱᰍ。　\color{#7c7b76} text　\color{#86867c} text　\color{#929082} text　\color{#9e9b87} text　\color{#aaa58d} text　\color{#c1b895} text !}}$
 
