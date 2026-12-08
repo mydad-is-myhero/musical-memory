@@ -26,7 +26,7 @@ ${\text{\color{#676765} ᕱᰍ。　\color{#7c7b76} i'm　\color{#86867c} the　
 <td>
   <details>
 <summary>$\color{#6b334a}{\textsf{ㅤㅤㅤㅤㅤPTㅤInfoㅤㅤㅤㅤㅤ}}$</summary>
-<sub>${\color{#717170}{\textsf text}}$
+<sub>${\color{#717170}{\textsf I'mㅤusuallyㅤoff - tabㅤorㅤawayㅤfromㅤkeyboardㅤ,ㅤwhisperㅤtoㅤinteractㅤ. }}$
 </br>
 ${\color{#676b67}{\textsf text}}$
 </br>
