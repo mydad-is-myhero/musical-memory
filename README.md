@@ -43,7 +43,7 @@ ${\color{#515e62}{\textsf Usuallyㅤsittingㅤbyㅤspawnㅤ,ㅤmyㅤspotㅤ,ㅤo
   <details>
 <summary>$\color{#964b64}{\textsf{ㅤㅤㅤㅤㅤPTㅤTitlesㅤㅤㅤㅤㅤ}}$</summary>
     
-<sub>Thankㅤyou ㅤ [pt-menu](https://github.com/pt-menu)ㅤ  [pt-hall-of-media](https://github.com/pt-hall-of-media)ㅤ  [pt-medals](https://github.com/pt-medals)ㅤ  [cosplaytown](https://github.com/cosplaytown)ㅤ  [pt-friendships](https://github.com/pt-friendships)ㅤ  [loverstown](https://github.com/loverstown)ㅤ  [pt-everypony](https://github.com/pt-everypony)ㅤ  !!ㅤ♡
+<sub>Thankㅤyou ㅤ [pt-menu](https://github.com/pt-menu)ㅤ,ㅤ[pt-hall-of-media](https://github.com/pt-hall-of-media)ㅤ,ㅤ[pt-medals](https://github.com/pt-medals)ㅤ,ㅤ[cosplaytown](https://github.com/cosplaytown)ㅤ,ㅤ[pt-friendships](https://github.com/pt-friendships)ㅤ,ㅤ[loverstown](https://github.com/loverstown)ㅤ,ㅤ[pt-everypony](https://github.com/pt-everypony)ㅤ  !!ㅤ♡
 
   </details>
   </td>
