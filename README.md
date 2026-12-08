@@ -12,7 +12,7 @@
 <div align="left"> ㅤ </div>
 <div align="left"> ㅤ </div>
 <p align="left">
-${\color{#4c505f}{\textsf . ⺣ . ᩙᧆ݂}} \color{#717170}{\textsf{flynn}}ㅤ\color{#b1a88e}{\textsf{or}}   \color{#878787}{\textsf{mimix}}  \color{#decfa3}{\textsf{he}}ㅤ\color{#b1a88e}{\textsf{any prns}}$
+${\color{#4c505f}{\textsf ⊹ ࣪ ˖ ໒꒱}} \color{#717170}{\textsf{flynn}}ㅤ\color{#b1a88e}{\textsf{or}}   \color{#878787}{\textsf{mimix}}  \color{#decfa3}{\textsf{he}}ㅤ\color{#b1a88e}{\textsf{any prns}}$
 <br/>
 ${\color{#b1a88e}{\textsf isfp-t }} \color{#decfa3}{\textsf{┣▇▇▇═──}} \color{#717170}{\textsf{bi-lesbian}}  \color{#4c505f}{\textsf{genderfluid}}$
 <br/>
