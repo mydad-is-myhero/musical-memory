@@ -16,7 +16,7 @@ ${\color{#4c505f}{\textsf . ⺣ . ᩙᧆ݂}} \color{#717170}{\textsf{flynn}}�
 <br/>
 ${\color{#b1a88e}{\textsf isfp-t }} \color{#decfa3}{\textsf{┣▇▇▇═──}} \color{#717170}{\textsf{bi-lesbian}}  \color{#4c505f}{\textsf{genderfluid}}$
 <br/>
-${\text{\color{#676765} ᕱᰍ。　\color{#7c7b76} text　\color{#86867c} text　\color{#929082} text　\color{#9e9b87} text　\color{#aaa58d} text　\color{#c1b895} text !}}$
+${\text{\color{#676765} ᕱᰍ。　\color{#7c7b76} i'm　\color{#86867c} the　\color{#929082} ruler　\color{#9e9b87} of　\color{#aaa58d} every\color{#c1b895}thing !}}$
 
 　 　<sub><a href= "https://y0urm0thar.atabook.org"> sign atabook</a> ㅤ $${\color{#612e42}✦}$$ ㅤ <a href= "https://discord.gg/d9G3MUz4t">contact me</a> ㅤ $${\color{#492131}✦}$$ ㅤ <a href= "https://y0urm0thar.carrd.co">other info</a>
 
