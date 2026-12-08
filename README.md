@@ -2,7 +2,7 @@
 
 <p align="center"
   
-![](https://komarev.com/ghpvc/?username=situationcritical&color=492131&style=plastic&label=blueprints)　 ${\text{\color{#612e42} i gotta　\color{#744c47} make you　\color{#755249} laugh your　\color{#75584c} guts out !!　\color{#755e50} that's　\color{#756356} my　\color{#74685c} brand　\color{#75726b} of　\color{#878787} comedy !!}}$ 　( ᐡづ ᆺ◝ᐡ)
+![](https://komarev.com/ghpvc/?username=situationcritical&color=492131&style=plastic&label=blueprints)　 ${\text{\color{#612e42} i gotta　\color{#744c47} make you　\color{#755249} laugh your　\color{#75584c} guts out !!　\color{#755e50} that's　\color{#756356} my　\color{#74685c} brand　\color{#75726b} of　\color{#878787} comedy !!}}$ 　(=`ω´=)
 
 </p>
 
