@@ -18,14 +18,14 @@ ${\color{#B0B090}{\textsf isfp-t }} \color{#BBBA96}{\textsf{┣▇▇▇═─
 <br/>
 ${\text{\color{#556163} ᕱᰍ。　\color{#858A7A} i'm　\color{#B0B090} the　\color{#BBBA96} ruler　\color{#C4C3A1} of　\color{#D1D0AE} every\color{#DBDABD}thing !}}$
 
-　 　<sub><a href= "https://y0urm0thar.atabook.org"> sign atabook</a> ㅤ $${\color{#612e42}✦}$$ ㅤ <a href= "https://discord.gg/d9G3MUz4t">contact me</a> ㅤ $${\color{#492131}✦}$$ ㅤ <a href= "https://y0urm0thar.carrd.co">other info</a>
+　 　<sub><a href= "https://y0urm0thar.atabook.org"> sign atabook</a> ㅤ $${\color{#4D2A3B}✦}$$ ㅤ <a href= "https://discord.gg/d9G3MUz4t">contact me</a> ㅤ $${\color{#4D2A3B}✦}$$ ㅤ <a href= "https://y0urm0thar.carrd.co">other info</a>
 
 <div align="left"> ㅤ </div>
 
 <tr>
 <td>
   <details>
-<summary>$\color{#6b334a}{\textsf{ㅤㅤㅤㅤㅤPTㅤInfoㅤㅤㅤㅤㅤ}}$</summary>
+<summary>$\color{#4D2A3B}{\textsf{ㅤㅤㅤㅤㅤPTㅤInfoㅤㅤㅤㅤㅤ}}$</summary>
 <sub>${\color{#556163}{\textsf I'mㅤusuallyㅤoff - tabㅤorㅤawayㅤfromㅤkeyboardㅤ,ㅤwhisperㅤtoㅤinteract. }}$
 </br>
 ${\color{#858A7A}{\textsf C + hㅤheavilyㅤencouragedㅤ,ㅤifㅤI'mㅤnotㅤwithㅤothers.ㅤ}}$
@@ -41,7 +41,7 @@ ${\color{#BBBA96}{\textsf Usuallyㅤsittingㅤbyㅤspawnㅤ,ㅤmyㅤspotㅤ,ㅤo
   <tr>
 <td>
   <details>
-<summary>$\color{#964b64}{\textsf{ㅤㅤㅤㅤㅤPTㅤTitlesㅤㅤㅤㅤㅤ}}$</summary>
+<summary>$\color{#64313E}{\textsf{ㅤㅤㅤㅤㅤPTㅤTitlesㅤㅤㅤㅤㅤ}}$</summary>
     
 <sub>Thankㅤyou ㅤ [pt-menu](https://github.com/pt-menu)ㅤ,ㅤ[pt-hall-of-media](https://github.com/pt-hall-of-media)ㅤ,ㅤ[pt-medals](https://github.com/pt-medals)ㅤ,ㅤ[cosplaytown](https://github.com/cosplaytown)ㅤ,ㅤ[pt-friendships](https://github.com/pt-friendships)ㅤ,ㅤ[loverstown](https://github.com/loverstown)ㅤ,ㅤ[pt-everypony](https://github.com/pt-everypony)ㅤ  !!ㅤ♡
 
