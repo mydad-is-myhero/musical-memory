@@ -12,9 +12,9 @@
 <div align="left"> ㅤ </div>
 <div align="left"> ㅤ </div>
 <p align="left">
-${\color{#2A3B4E}{\textsf ⊹ ࣪ ˖ ໒꒱}} \color{#556163}{\textsf{flynn}}ㅤ\color{#858A7A}{\textsf{or}}   \color{#878787}{\textsf{mimix}}  \color{#decfa3}{\textsf{he}}ㅤ\color{#b1a88e}{\textsf{any prns}}$
+${\color{#2A3B4E}{\textsf ⊹ ࣪ ˖ ໒꒱}} \color{#556163}{\textsf{flynn}}ㅤ\color{#B0B090}{\textsf{or}}   \color{#858A7A}{\textsf{mimix}}  \color{#decfa3}{\textsf{he}}ㅤ\color{#b1a88e}{\textsf{any prns}}$
 <br/>
-${\color{#858A7A}{\textsf isfp-t }} \color{#decfa3}{\textsf{┣▇▇▇═──}} \color{#556163}{\textsf{bi-lesbian}}  \color{#2A3B4E}{\textsf{genderfluid}}$
+${\color{#B0B090}{\textsf isfp-t }} \color{#decfa3}{\textsf{┣▇▇▇═──}} \color{#556163}{\textsf{bi-lesbian}}  \color{#2A3B4E}{\textsf{genderfluid}}$
 <br/>
 ${\text{\color{#676765} ᕱᰍ。　\color{#7c7b76} i'm　\color{#86867c} the　\color{#929082} ruler　\color{#9e9b87} of　\color{#aaa58d} every\color{#c1b895}thing !}}$
 
