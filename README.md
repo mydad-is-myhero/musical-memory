@@ -28,11 +28,11 @@ ${\text{\color{#556163} ᕱᰍ。　\color{#858A7A} i'm　\color{#B0B090} the　
 <summary>$\color{#6b334a}{\textsf{ㅤㅤㅤㅤㅤPTㅤInfoㅤㅤㅤㅤㅤ}}$</summary>
 <sub>${\color{#556163}{\textsf I'mㅤusuallyㅤoff - tabㅤorㅤawayㅤfromㅤkeyboardㅤ,ㅤwhisperㅤtoㅤinteract. }}$
 </br>
-${\color{#676b67}{\textsf C + hㅤheavilyㅤencouragedㅤ,ㅤifㅤI'mㅤnotㅤwithㅤothers.ㅤ}}$
+${\color{#858A7A}{\textsf C + hㅤheavilyㅤencouragedㅤ,ㅤifㅤI'mㅤnotㅤwithㅤothers.ㅤ}}$
 </br>
-${\color{#5b6563}{\textsf Pleaseㅤdon'tㅤcopyㅤmyㅤskinsㅤ,ㅤlightㅤinspoㅤisㅤokay.}}$
+${\color{#B0B090}{\textsf Pleaseㅤdon'tㅤcopyㅤmyㅤskinsㅤ,ㅤlightㅤinspoㅤisㅤokay.}}$
 </br>
-${\color{#515e62}{\textsf Usuallyㅤsittingㅤbyㅤspawnㅤ,ㅤmyㅤspotㅤ,ㅤorㅤmarket.}}$
+${\color{#BBBA96}{\textsf Usuallyㅤsittingㅤbyㅤspawnㅤ,ㅤmyㅤspotㅤ,ㅤorㅤmarket.}}$
 
 
   </details>
